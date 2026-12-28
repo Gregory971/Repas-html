@@ -5,7 +5,7 @@ courses, inventaire du frigo et banque d'aliments.
 
 **➡️ [Ouvrir l'application](https://gregory971.github.io/Repas-html/)**
 
-Page unique et autonome, sans dépendance à installer. Version courante : **v0.24**.
+Page unique et autonome, sans dépendance à installer. Version courante : **v0.26**.
 
 Fonctionne **hors ligne** et s'**installe** comme une application (menu du navigateur →
 « Installer » / « Ajouter à l'écran d'accueil »).
@@ -77,10 +77,11 @@ npm run check
 
 ## Photos des plats
 
-35 des 52 recettes du catalogue sont illustrées par des photos issues de
-**Wikimedia Commons**, sous licence libre. Les fichiers sont hébergés dans `data/photos/`
-plutôt qu'appelés à distance, et `data/photo-credits.json` porte pour chacun l'auteur, la
-licence et la page d'origine.
+347 des 370 recettes du catalogue ont une photo. 312 sont des photos de recettes
+importées, affichées depuis leur site d'origine (voir plus haut). Les 35 autres illustrent
+des recettes de la collection de départ et viennent de **Wikimedia Commons**, sous licence
+libre. Leurs fichiers sont hébergés dans `data/photos/` plutôt qu'appelés à distance, et
+`data/photo-credits.json` porte pour chacun l'auteur, la licence et la page d'origine.
 
 Le choix est fait **fichier par fichier**, à la main. Une sélection automatique du premier
 résultat ramenait la capitale du Sri Lanka pour « Colombo de poulet » et celle du Ghana
@@ -183,7 +184,7 @@ n'autorise les scripts de la page que par leur empreinte, calculée à la constr
 ## Développement
 
 ```bash
-npm install          # tailwindcss + jsdom
+npm install          # tailwindcss + jsdom (Node 22.22.2+, 24.15+ ou 26+)
 npm run build        # src/ -> index.html, puis recompilation du CSS
 npm test             # tests unitaires et d'intégration
 npm run check        # construit puis teste
